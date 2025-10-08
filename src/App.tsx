@@ -1,10 +1,12 @@
-import { JobList } from "./Two/JobList";
+import { Collections } from "./Three/Collections";
 
 function App() {
   return (
     <>
-      <div className="flex h-screen w-full items-center justify-center bg-[#E6EFFA]">
-        <JobList />
+      <div className="flex w-full items-center justify-center bg-[#E6EFFA]">
+        {/* <UserProfile /> */}
+        {/* <JobList /> */}
+        <Collections />
       </div>
     </>
   );
