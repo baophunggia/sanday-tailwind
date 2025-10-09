@@ -1,4 +1,4 @@
-import { ReviewForm } from "./Four/ReviewForm";
+import { Notification } from "./Six/Notification";
 
 function App() {
   return (
@@ -7,7 +7,9 @@ function App() {
         {/* <UserProfile /> */}
         {/* <JobList /> */}
         {/* <Collections /> */}
-        <ReviewForm />
+        {/* <ReviewForm /> */}
+        {/* <UserList /> */}
+        <Notification />
       </div>
     </>
   );
