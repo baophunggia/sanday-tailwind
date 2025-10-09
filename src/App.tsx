@@ -1,4 +1,4 @@
-import { Subscriptions } from "./Seven/Subscriptions";
+import { LandingPage } from "./LandingPage";
 
 function App() {
   return (
@@ -10,7 +10,10 @@ function App() {
         {/* <ReviewForm /> */}
         {/* <UserList /> */}
         {/* <Notification /> */}
-        <Subscriptions />
+        {/* <Subscriptions /> */}
+        {/* <JobPositions /> */}
+        {/* <AccountList /> */}
+        <LandingPage />
       </div>
     </>
   );
